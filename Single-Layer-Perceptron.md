@@ -1,2 +1,13 @@
-The perceptron is an algorithm for supervised learning of binary classifiers (functions that can decide whether an input, represented by a vector of numbers, belongs to some specific class or not). It is a type of linear classifier, i.e. a classification algorithm that makes its predictions based on a linear predictor function combining a set of weights with the feature vector. The algorithm allows for online learning, in that it processes elements in the training set one at a time.
+# What is it?
+The Perceptron is an algorithm for supervised learning of binary classifiers. This kind of classifiers decide whether an input, represented by a vector of numbers, belongs to some specific class (1) or not (0). It is a type of linear classifier, which means that the classification algorithm that makes its predictions is based on a linear predictor function (activation function) combining a set of weights with the feature vector, just like in linear regression. The algorithm allows for online learning, in that it processes elements in the training set one at a time [1]. 
+
+# How does it work?
+The Perceptron is inspired by the information processing of a single neural cell called a neuron. A neuron accepts input signals via its dendrites, which pass the electrical signal down to the cell body. In a similar way, the Perceptron receives input signals from examples of training data that we weight and combine in the activation function. The activation is then transformed into an output value or prediction using a transfer function, such as the step transfer function or sigmoid function. In this way, the Perceptron is a classification algorithm for problems with two classes (0 and 1) where a linear equation (hyperplane) can be used to separate the two classes. It is closely related to linear regression and logistic regression that make predictions in a similar way (e.g. a weighted sum of inputs). The weights of the Perceptron algorithm must be estimated from the training data using stochastic gradient descent [2].
+
+# References
+1. [Perceptron - Wikipedia-](https://en.wikipedia.org/wiki/Perceptron)
+2. [The perceptron algorithm in python](http://machinelearningmastery.com/implement-perceptron-algorithm-scratch-python/)
+
+
+
 
